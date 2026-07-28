@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Environment
+.env
+
+# Chroma DB
+db/
+
+# Uploads
+uploads/
+
+# Node
+node_modules/
+
+# React
+dist/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
